@@ -7,6 +7,16 @@ Welcome to the MapMemoryCore wiki!
 * Enable the app to allow the user to view the address, select transportation mode and open up google maps app for directions
 * Enable the user to also include a widget listing addresses to easily click and open directions in google maps app.
 
+### Setup
+
+We are going to break the app in two projects. The core of the app is what's available in this repository.
+
+* create MapMemoryCore including dependencies
+* Include Dagger2 in this layer of abstraction
+* create MapMemory project
+* Hook MapMemory to MapMemoryCore
+
+
 ### AddressesView
 
 The user views all addresses and can create from here a new address or view detail information.
@@ -15,4 +25,13 @@ The user views all addresses and can create from here a new address or view deta
 * User can select one address which opens another detailed view.
 * Allow user to request to the app a new address.
 
+Implementation:
+* write unit tests which initially add addresses
+* using MVP allow for view declaration to be an interface
+* Test the MVP through a testing view which implements the interface
+* After doing the tests connect MapMemory with MapMemoryCore
+* Do a simple espresso test checking the view is receiving addresses
+* Include a RecyclerView which populates with addresses.
+* In the core project allow for having an address selected to open another view.
+* Go back to the app and implement the previous step.
 
