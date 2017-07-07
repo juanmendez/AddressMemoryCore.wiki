@@ -35,3 +35,8 @@ Implementation:
 * In the core project allow for having an address selected to open another view.
 * Go back to the app and implement the previous step.
 
+Core project must be free from Android
+* Initially Mocking-Realm project was used directly to test the creation of realm operations
+* AddressProvider is now an interface free of Realm, realm support occurs at RealmAddressProvider
+* TestAddressProvider is in the test environment implementing AddressProvider
+
