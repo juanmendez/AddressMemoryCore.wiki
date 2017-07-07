@@ -1,3 +1,3 @@
 Welcome to the MapMemoryCore wiki!
 
-Read User stories
+Read [User Stories](/User-Stories)
