@@ -37,6 +37,6 @@ Implementation:
 
 ### Core project must be free from Android
 * Initially Mocking-Realm project was used directly to test the creation of `Realm` transactions
-* AddressProvider is now an interface free of `Realm`, realm support occurs at RealmAddressProvider
-* TestAddressProvider is in the test environment implementing AddressProvider
+* `AddressProvider` is now an interface free of `Realm`, that functionality went into `RealmAddressProvider`
+* `TestAddressProvider` is in the test environment implementing `AddressProvider`
 
