@@ -25,7 +25,16 @@ The user views all addresses and can create from here a new address or view deta
 * User can select one address which opens another detailed view.
 * Allow user to request to the app a new address.
 
-Implementation:
+### AddressesView
+* allow user to enter a new address
+* * let user to fill in address by current geolocation
+* * let user enter address manually if offline
+* * let user pick one address from matching ones based on what she has entered so far
+* allow user to edit a previous address
+* * user can edit address just as it is done above
+* enable user to pick a photo or take one for her address
+
+### Implementation:
 * write unit tests which initially add addresses
 * using MVP allow for view declaration to be an interface
 * Test the MVP through a testing view which implements the interface
