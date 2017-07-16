@@ -46,6 +46,6 @@ The user views all addresses and can create from here a new address or view deta
 
 ### Core project must be free from Android
 * Initially Mocking-Realm project was used directly to test the creation of `Realm` transactions
-* `AddressProvider` is now an interface free of `Realm`, that functionality went into `RealmAddressProvider`
+* `AddressProvider` is now an interface free of `Realm`, that functionality went into `DroidAddressProvider`
 * `TestAddressProvider` is in the test environment implementing `AddressProvider`
 
