@@ -27,9 +27,10 @@ The user views all addresses and can create from here a new address or view deta
 
 ### AddressesView
 * allow user to enter a new address
-* * let user to fill in address by current geolocation
-* * let user enter address manually if offline
-* * let user pick one address from matching ones based on what she has entered so far
+* * let the user to fill in address by current geolocation
+* * let the user enter address manually if offline
+* * let the user pick one address from matching ones based on what she has entered so far
+* * on top of the choices allow the user to pick a photo or select one from her gallery
 * allow user to edit a previous address
 * * user can edit address just as it is done above
 * enable user to pick a photo or take one for her address
