@@ -1,4 +1,4 @@
-Welcome to the MapMemoryCore wiki!
+Welcome to the AddressMemoryCore wiki!
 
 ### What's the purpose of this app?
 
@@ -11,10 +11,10 @@ Welcome to the MapMemoryCore wiki!
 
 We are going to break the app in two projects. The core of the app is what's available in this repository.
 
-* create MapMemoryCore including dependencies
+* create AddressMemoryCore including dependencies
 * Include Dagger2 in this layer of abstraction
-* create MapMemory project
-* Hook MapMemory to MapMemoryCore
+* create AddressMemory project
+* Hook AddressMemory to AddressMemoryCore 
 
 
 ### AddressesView
@@ -39,7 +39,7 @@ The user views all addresses and can create from here a new address or view deta
 * write unit tests which initially add addresses
 * using MVP allow for view declaration to be an interface
 * Test the MVP through a testing view which implements the interface
-* After doing the tests connect MapMemory with MapMemoryCore
+* After doing the tests connect AddressMemory with AddressMemoryCore 
 * Do a simple espresso test checking the view is receiving addresses
 * Include a RecyclerView which populates with addresses.
 * In the core project allow for having an address selected to open another view.
