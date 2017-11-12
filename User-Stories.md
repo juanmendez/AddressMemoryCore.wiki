@@ -12,7 +12,7 @@ Welcome to the AddressMemoryCore wiki!
 We are going to break the app in two projects. The core of the app is what's available in this repository.
 
 * create AddressMemoryCore including dependencies
-* Include Dagger2 in this layer of abstraction
+* Create a core module object which is fed by the real application. No need for dependency injection.
 * create AddressMemory project
 * Hook AddressMemory to AddressMemoryCore 
 
